@@ -1,0 +1,5 @@
+adaptateurs/
+sortie_entrainement/
+.venv/
+__pycache__/
+.pytest_cache/
